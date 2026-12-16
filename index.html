@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Subin Sunil | Portfolio</title>
+    <meta name="description" content="Subin Sunil is a creative designer and front end engineer in Dubai. Websites, branding and graphic design." />
+    <meta property="og:title" content="Subin Sunil | Portfolio" />
+    <meta property="og:image" content="/hero.jpg" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script type="module" crossorigin src="/assets/index-Bi07ihQb.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DMXQz7iS.css">
+  </head>
+  <body>
+    <noscript><style>.backdrop{display:block!important}.header{opacity:1!important}</style></noscript>
+    <a class="skip" href="#portfolio">Skip to portfolio</a>
+
+    <div class="backdrop" aria-hidden="true"></div>
+    <canvas class="stage" aria-hidden="true"></canvas>
+
+    <header class="header">
+      <a class="name" href="#hero">Subin Sunil</a>
+      <nav aria-label="Main">
+        <a href="#portfolio" data-nav="portfolio">Portfolio</a>
+        <a href="#about" data-nav="about">About</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <h1 class="sr-only">Subin Sunil, creative designer and developer</h1>
+        <a class="cue key" href="#portfolio">Scroll to portfolio<svg width="9" height="18" viewBox="0 0 9 18" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path class="shaft" pathLength="1" d="M4.5 0v17"/><path d="M1 13.500 4.500 17 8 13.500"/></svg></a>
+      </section>
+
+      <section id="portfolio" class="portfolio" aria-label="Portfolio">
+        <div class="ui" inert>
+          <div class="controls">
+            <div class="filters" role="group" aria-label="Filter projects">
+              <button type="button" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" data-filter="web" aria-pressed="false">Websites</button>
+              <button type="button" data-filter="brand" aria-pressed="false">Branding</button>
+              <button type="button" data-filter="design" aria-pressed="false">Graphic design</button>
+            </div>
+            <div class="views" role="group" aria-label="Layout">
+              <button type="button" data-view="carousel" aria-pressed="true" aria-label="Carousel view">
+                <svg width="24" height="14" viewBox="0 0 24 14" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="7.5" y="1" width="9" height="12"/><rect x="1" y="4" width="3.5" height="6"/><rect x="19.5" y="4" width="3.5" height="6"/></svg>
+              </button>
+              <button type="button" data-view="grid" aria-pressed="false" aria-label="Grid view">
+                <svg width="22" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="1" y="1" width="9" height="5"/><rect x="12" y="1" width="9" height="5"/><rect x="1" y="8" width="9" height="5"/><rect x="12" y="8" width="9" height="5"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="caption" aria-live="polite">
+            <h2><button type="button" class="title"></button></h2>
+            <p class="kind"></p>
+            <a class="home key" href="#hero"><svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M4 .5.500 4 4 7.500M.5 4H12"/></svg>Back to home</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Project page, filled in by src/detail.js -->
+    <section class="detail" role="dialog" tabindex="-1" hidden inert>
+      <div class="media"></div>
+      <button type="button" class="to-list home key"><svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M4 .5.500 4 4 7.500M.5 4H12"/></svg>Back to projects</button>
+      <div class="panel">
+        <div class="panel-top">
+          <button type="button" class="back">
+            <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M6 1 1 6l5 5M1 6h15"/></svg>
+            All projects
+          </button>
+          <span class="count"></span>
+        </div>
+        <h2 class="name-big"></h2>
+        <p class="tagline"></p>
+        <p class="about"></p>
+        <dl class="facts"></dl>
+        <a class="visit" target="_blank" rel="noopener">Visit the live site <span></span></a>
+        <div class="palette"><h3>Brand colours</h3><ul></ul></div>
+        <div class="talk">
+          <div class="clip">
+            <img src="/portrait.webp" alt="Subin Sunil" width="160" height="160" />
+            <video playsinline preload="metadata" hidden></video>
+            <button type="button" class="play" aria-label="Play presentation">
+              <svg class="i-play" width="10" height="12" viewBox="0 0 10 12" fill="currentColor" aria-hidden="true"><path d="M0 0v12l10-6z"/></svg>
+              <svg class="i-pause" width="10" height="12" viewBox="0 0 10 12" fill="currentColor" aria-hidden="true"><path d="M0 0h3.5v12H0zM6.5 0H10v12H6.5z"/></svg>
+            </button>
+          </div>
+          <div>
+            <p class="talk-title">Project presentation</p>
+            <p class="time"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About. The portrait and dots behind it are drawn by src/pages.js -->
+    <section class="page about-page" aria-label="About" tabindex="-1" hidden inert>
+      <div class="about-top">
+        <h2 class="headline">I build exactly <br />what I design</h2>
+        <p class="intro">I'm a creative designer and front end engineer in Dubai. The same person designs and codes, so what you approve is what goes live.</p>
+        <dl class="stats">
+          <div><dd><span class="sr-only">4 plus</span><b class="tally" style="--to: 4" aria-hidden="true"><sup>+</sup></b></dd><dt>Years of experience<small>Working since 2022</small></dt></div>
+          <div><dd><span class="sr-only">50 plus</span><b class="tally" style="--to: 50" aria-hidden="true"><sup>+</sup></b></dd><dt>Clients<small>Startups to agencies</small></dt></div>
+          <div><dd><span class="sr-only">100 plus</span><b class="tally" style="--to: 100" aria-hidden="true"><sup>+</sup></b></dd><dt>Projects<small>Brand, web and campaigns</small></dt></div>
+          <div><dd><span class="sr-only">3</span><b class="tally" style="--to: 3" aria-hidden="true"></b></dd><dt>Countries<small>UAE, UK and India</small></dt></div>
+        </dl>
+      </div>
+      <div class="about-more">
+        <section>
+          <h3>What I do</h3>
+          <ul class="doing">
+            <li class="on">
+              <h4><button type="button" aria-expanded="true" aria-controls="do-brand">Brand identity</button></h4>
+              <div class="show" id="do-brand">
+                <div class="print"><div><img src="/about/brand-1.webp" width="1200" height="900" alt="" loading="lazy" /><img src="/about/brand-2.webp" width="1200" height="900" alt="" loading="lazy" /><img src="/about/brand-3.webp" width="1200" height="900" alt="" loading="lazy" /></div><i></i><i></i><i></i><i></i></div>
+                <p>Logos, type, colour and guidelines that stay consistent as a brand grows.</p>
+                <a href="#portfolio" data-show="brand">See the branding</a>
+              </div>
+            </li>
+            <li>
+              <h4><button type="button" aria-expanded="false" aria-controls="do-web">Websites and apps</button></h4>
+              <div class="show" id="do-web" inert>
+                <div class="print"><div><img src="/about/web-1.webp" width="1200" height="900" alt="" loading="lazy" /><img src="/about/web-2.webp" width="1200" height="900" alt="" loading="lazy" /><img src="/about/web-3.webp" width="1200" height="900" alt="" loading="lazy" /></div><i></i><i></i><i></i><i></i></div>
+                <p>Designed in Figma, built in React and TypeScript. I have also designed and built three apps: a café app, a point of sale system and a CRM.</p>
+                <a href="#portfolio" data-show="web">See the websites</a>
+              </div>
+            </li>
+            <li>
+              <h4><button type="button" aria-expanded="false" aria-controls="do-design">Graphic design</button></h4>
+              <div class="show" id="do-design" inert>
+                <div class="print"><div><img src="/about/design-1.webp" width="1200" height="900" alt="" loading="lazy" /><img src="/about/design-2.webp" width="1200" height="900" alt="" loading="lazy" /><img src="/about/design-3.webp" width="1200" height="900" alt="" loading="lazy" /></div><i></i><i></i><i></i><i></i></div>
+                <p>Campaigns, posters, carousels and ads made for a crowded feed.</p>
+                <a href="#portfolio" data-show="design">See the designs</a>
+              </div>
+            </li>
+            <li>
+              <h4><button type="button" aria-expanded="false" aria-controls="do-ai">AI content</button></h4>
+              <div class="show" id="do-ai" inert>
+                <div class="print"><div><img src="/about/ai-1.webp" width="1200" height="900" alt="" loading="lazy" /><img src="/about/ai-2.webp" width="1200" height="900" alt="" loading="lazy" /><img src="/about/ai-3.webp" width="1200" height="900" alt="" loading="lazy" /></div><i></i><i></i><i></i><i></i></div>
+                <p>Cinematic videos and campaign visuals, directed with a clear idea. Turnaround is up to 40% faster.</p>
+                <a href="#portfolio" data-show="design">See the work</a>
+              </div>
+            </li>
+          </ul>
+        </section>
+        <section>
+          <h3>Where I've worked</h3>
+          <!-- --a and --b are the start and end of a job, in years after January 2022. "now" keeps growing by itself -->
+          <ol class="career">
+            <li style="--a: 4.5; --b: var(--now)"><h4>Multimedia and Content Designer</h4><span class="when">Jul 2026 to now</span><p>Property Shop Investment, Abu Dhabi</p><i aria-hidden="true"></i></li>
+            <li style="--a: 4.083; --b: var(--now)"><h4>Freelance Web Developer</h4><span class="when">Feb 2026 to now</span><p>Lumora Future Clicks, United Kingdom</p><i aria-hidden="true"></i></li>
+            <li style="--a: 3.5; --b: var(--now)"><h4>Senior Graphic Designer, Web and App Developer</h4><span class="when">Jul 2025 to now</span><p>SpecMedia Creative L.L.C, Dubai</p><i aria-hidden="true"></i></li>
+            <li style="--a: 2.083; --b: 3.5"><h4>Senior Graphic Designer and Creative Team Head</h4><span class="when">Feb 2024 to Jun 2025</span><p>Honeykode Technologies, Kerala. Led a team of more than 15.</p><i aria-hidden="true"></i></li>
+            <li style="--a: 0.667; --b: 2.083"><h4>Graphic Designer</h4><span class="when">Sep 2022 to Jan 2024</span><p>Sree Creations, Kerala</p><i aria-hidden="true"></i></li>
+            <li style="--a: 0; --b: var(--now)"><h4>Independent Designer and Developer</h4><span class="when">2022 to now</span><p>Working with clients worldwide</p><i aria-hidden="true"></i></li>
+          </ol>
+          <div class="years" aria-hidden="true"><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+        </section>
+        <section>
+          <h3>What I use</h3>
+          <!-- Logos are in public/tools. Veo and Seedance use the logos of their makers -->
+          <dl class="tools">
+            <div><dt>Design</dt><dd><ul>
+              <li><i aria-hidden="true" style="--logo: url(/tools/figma.svg)"></i>Figma</li>
+              <li><i aria-hidden="true" style="--logo: url(/tools/adobephotoshop.svg)"></i>Photoshop</li>
+              <li><i aria-hidden="true" style="--logo: url(/tools/adobeillustrator.svg)"></i>Illustrator</li>
+              <li><i aria-hidden="true" style="--logo: url(/tools/adobepremierepro.svg)"></i>Premiere Pro</li>
+              <li><i aria-hidden="true" style="--logo: url(/tools/davinciresolve.svg)"></i>DaVinci Resolve</li>
+            </ul></dd></div>
+            <div><dt>Code</dt><dd><ul>
+              <li><i aria-hidden="true" style="--logo: url(/tools/react.svg)"></i>React</li>
+              <li><i aria-hidden="true" style="--logo: url(/tools/typescript.svg)"></i>TypeScript</li>
+              <li><i aria-hidden="true" style="--logo: url(/tools/php.svg)"></i>PHP</li>
+              <li><i aria-hidden="true" style="--logo: url(/tools/wordpress.svg)"></i>WordPress</li>
+            </ul></dd></div>
+            <div><dt>AI</dt><dd><ul>
+              <li><i aria-hidden="true" style="--logo: url(/tools/midjourney.svg)"></i>Midjourney</li>
+              <li><i aria-hidden="true" style="--logo: url(/tools/deepmind.svg)"></i>Veo</li>
+              <li><i aria-hidden="true" style="--logo: url(/tools/kling.svg)"></i>Kling</li>
+              <li><i aria-hidden="true" style="--logo: url(/tools/bytedance.svg)"></i>Seedance</li>
+              <li><i aria-hidden="true" class="letter">H</i>Higgsfield</li>
+              <li><i aria-hidden="true" style="--logo: url(/tools/claudecode.svg)"></i>Claude Code</li>
+            </ul></dd></div>
+          </dl>
+        </section>
+        <section class="ending">
+          <h3>Have a project in mind?</h3>
+          <a class="solid" href="#contact">Get in touch</a>
+        </section>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="page contact-page" aria-label="Contact" tabindex="-1" hidden inert>
+      <div class="contact">
+        <div class="where"><span>Dubai, UAE</span><time class="clock"></time></div>
+        <div class="strip" role="img" aria-label="Portrait of Subin Sunil drawn in dots"><i></i><i></i><i></i><i></i></div>
+        <ul class="links">
+          <li><a href="https://wa.me/971561061282" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://www.instagram.com/_.subin._._.__/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/in/subin-sunil-7224b920b/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.behance.net/subinsunil3" target="_blank" rel="noopener">Behance</a></li>
+          <li><a href="mailto:subinsunil54@gmail.com">Email</a></li>
+        </ul>
+        <form class="form" novalidate>
+          <label class="field"><span class="sr-only">Name</span><input name="name" autocomplete="name" placeholder="Name" required /></label>
+          <label class="field reply"><span>Reply to</span><input name="reply" autocomplete="email" placeholder="Email or phone number" required /></label>
+          <div class="message">
+            <i></i><i></i><i></i><i></i>
+            <fieldset>
+              <legend class="sr-only">Type of project</legend>
+              <label><input type="radio" name="type" value="Website" /><span>Website</span></label>
+              <label><input type="radio" name="type" value="Branding" /><span>Branding</span></label>
+              <label><input type="radio" name="type" value="Graphic design" /><span>Graphic design</span></label>
+            </fieldset>
+            <textarea name="message" aria-label="Tell me about your project" placeholder="Tell me about your project" required></textarea>
+          </div>
+          <input class="trap" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <p class="note" role="status">I usually reply within one business day</p>
+          <button class="solid" type="submit">Get in touch</button>
+        </form>
+        <p class="direct"><a href="tel:+971561061282">+971 56 106 1282</a><a href="mailto:subinsunil54@gmail.com">subinsunil54@gmail.com</a></p>
+      </div>
+    </section>
+
+  </body>
+</html>
