@@ -4450,12 +4450,13 @@ void main() {
     }
   }
   n = at * 2.0 - 1.0;
+  float bend = uRes.x < uRes.y ? 0.25 : 1.0;    // tall screens: the side cards reach the edges, so a gentle bend there
   float x = abs(n.x), flare = pow(x, 11.0) * mix(1.0, 0.1, uDetail), fringe = pow(x, 7.0) * mix(1.0, 0.35, uDetail);
   vec3 c = vec3(0.0), a = vec3(0.0), total = vec3(0.0);
   for (int i = 0; i < 11; i++) {
     float t = float(i) / 10.0, o = t - 0.5;
     vec3 w = vec3(1.0 - smoothstep(0.0, 0.65, t), 1.0 - smoothstep(0.0, 0.5, abs(o)), smoothstep(0.35, 1.0, t));
-    vec2 s = vec2(n.x * (1.0 + o * 0.055 * fringe * uLens), n.y * (1.0 + (0.72 + o * 0.16) * flare * uLens)); // shorter near the edges, as if turning away
+    vec2 s = vec2(n.x * (1.0 + o * 0.055 * fringe * uLens), n.y * (1.0 + (0.72 + o * 0.16) * flare * bend * uLens)); // shorter near the edges, as if turning away
     vec4 k = texture2D(uCards, s * 0.5 + 0.5 + flow * toUv * (0.15 + o * 0.035));
     c += k.rgb * w; a += k.a * w; total += w;
   }
